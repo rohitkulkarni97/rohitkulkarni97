@@ -169,37 +169,37 @@ Team projects developed through formal sprints, milestones, issue tracking, revi
 ### Graphics Programming Portfolio
 **C/C++ · OpenGL · GLSL**
 
-Four graphics projects built from scratch without a game engine.
+Four graphics assignments written without a game engine for RIT's IGME 740 Game Graphics Programming. Each one extends a course example.
 
-#### [OpenGL Paint App](https://github.com/rohitkulkarni97/740_Assignment_1)
+#### [Phong Lighting](https://github.com/rohitkulkarni97/740_Assignment_3)
 
-- Built a paint-style application directly in OpenGL.
-- Implemented input handling, brush primitives, and framebuffer drawing.
+- Wrote per-vertex and per-fragment Phong lighting in GLSL, shown side by side on two teapots.
+- Added multiple movable point lights, with controls to select and move them.
+- Built on a course framework for the camera, mesh loading, and shader classes.
+
+#### [Ray-Sphere Compute Shader](https://github.com/rohitkulkarni97/740_Assignment_4)
+
+- Wrote a GLSL compute shader that ray-tests up to 33.5 million particles against a movable sphere in about 4 ms on an RTX 5070 laptop GPU.
+- Built an adjustable particle grid in GPU buffers shared by the compute and vertex shaders.
+- Extended a course example that supplied the camera, shader classes, and buffer setup.
 
 #### [Character Rig in OpenGL](https://github.com/rohitkulkarni97/740_Assignment_2)
 
-- Built a hierarchical character rig with parented transforms.
-- Implemented articulated posing and animation using matrix mathematics and 3D transformations.
+- Built a 2D character with 16 body parts in a parent/child hierarchy, so rotating one part moves everything attached to it.
+- Wrote the transform and object classes and the keyboard controls to select and rotate parts.
 
-#### [Programmable Rendering Pipeline](https://github.com/rohitkulkarni97/740_Assignment_3)
+#### [OpenGL Paint App](https://github.com/rohitkulkarni97/740_Assignment_1)
 
-- Implemented a programmable OpenGL rendering pipeline.
-- Wrote custom GLSL vertex and fragment shaders for geometry, shading, and visual effects.
-
-#### [Particle System](https://github.com/rohitkulkarni97/740_Assignment_4)
-
-- Built a reusable OpenGL particle-system renderer.
-- Separated the engine scaffold into camera, shader, shader-program, particle-system, and text modules.
-- Organized GLSL source files into a dedicated shader pipeline.
+- Built a 2D drawing program for points, lines, triangles, quads, and polygons.
+- Added a live preview while drawing and right-click menus for shape, color, and size.
 
 ### [Contra Remake](https://github.com/rohitkulkarni97/P797_G1_ContraRemake)
-**Unreal Engine · C++**
+**Unreal Engine 5.2 · Blueprints · Team of two**
 
-An Unreal Engine recreation of the classic Contra arcade shooter.
+A side-view remake of the classic Contra arcade shooter, made for RIT's IGME 797 production-studio course.
 
-- Built gameplay logic in C++ within a complete Unreal project.
-- Worked across the project’s source, configuration, and Unreal build structure.
-- Delivered the game as part of RIT’s IGME 797 production-studio course.
+- Built the gun and fire-rate logic, projectiles, and mouse aiming in Blueprints.
+- Built the turret and soldier enemies, and the power-up data and states.
 
 ### [Minimal Engine](https://github.com/urvashi1206/GameEngineDesign)
 **C++ · CMake · Ninja · vcpkg · Vulkan · GLSL**
